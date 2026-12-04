@@ -1,0 +1,127 @@
+:root {
+  --bg: #0f172a;
+  --card-bg: #ffffff;
+  --accent: #2563eb;
+  --danger: #dc2626;
+  --ok: #16a34a;
+  --text: #1e293b;
+  --muted: #64748b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e3a8a, #0f172a);
+  font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 32px 28px;
+  max-width: 380px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: var(--muted);
+}
+
+h1 { margin-top: 0; font-size: 22px; }
+
+.subtitulo { color: var(--muted); font-size: 14px; }
+
+form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 14px 0 4px;
+}
+
+form input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+form button:hover { filter: brightness(1.1); }
+
+.aviso {
+  margin-top: 16px;
+  font-size: 11px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.reveal ul { padding-left: 20px; font-size: 14px; }
+.reveal li { margin-bottom: 8px; }
+
+/* Panel en vivo */
+.panel-body {
+  display: block;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 24px;
+}
+
+.panel-body h1 { color: #f87171; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  font-size: 15px;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #334155;
+}
+
+th { color: #94a3b8; font-size: 13px; text-transform: uppercase; }
+
+.fila-http td { color: #fca5a5; font-weight: 600; }
+.fila-https td { color: #86efac; }
+
+#btnReset {
+  margin-top: 24px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--danger);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
