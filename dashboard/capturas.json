@@ -1,0 +1,20 @@
+[
+  {
+    "hora": "10:15:02",
+    "usuario": "ana.garcia@correo.es",
+    "password": "MiPasswordSecreta123",
+    "protocolo": "HTTP"
+  },
+  {
+    "hora": "10:15:48",
+    "usuario": "carlos_99",
+    "password": "qwerty2026",
+    "protocolo": "HTTP"
+  },
+  {
+    "hora": "10:15:59",
+    "usuario": "sepeman.nabo@correo.es",
+    "password": "contraseñita",
+    "protocolo": "HTTP"
+  }
+]
