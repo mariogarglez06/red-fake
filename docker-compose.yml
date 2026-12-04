@@ -1,0 +1,15 @@
+services:
+  web-test:
+    image: nginx:alpine
+    ports:
+      - "127.0.0.1:8080:80"
+    networks:
+      - lab-net
+networks:
+  lab-net:
+    name: red-fake-net
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.50.0/24
+          gateway: 172.30.50.1
