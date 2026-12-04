@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+  portal-http:
+    build: .
+    container_name: web-http
+    command: ["--mode", "http", "--port", "80"]
+    ports:
+      - "80:80"
+    volumes:
+      - ./capturas.json:/app/capturas.json
+
+  portal-https:
+    build: .
+    container_name: web-https
+    command: ["--mode", "https", "--port", "443"]
+    ports:
+      - "443:443"
+    volumes:
+      - ./capturas.json:/app/capturas.json
+      - ./certs:/app/certs
