@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Variables de entorno
+.env
+.env.*
+
+# Logs y datos locales
+*.log
+*.db
+*.sqlite3
+data/
+captures/
+*.pcap
+*.pcapng
+
+# Certificados y claves privadas
+*.pem
+*.key
+*.crt
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
